@@ -1,0 +1,86 @@
+{
+  "items": [
+    {
+      "auto_disabled": false,
+      "auto_reason": "",
+      "blocked": false,
+      "doh": "",
+      "id": "yandex",
+      "ipv4": [
+        "77.88.8.8",
+        "77.88.8.1"
+      ],
+      "ipv6": [],
+      "name": "Яндекс DNS",
+      "reason": "",
+      "sort": 100,
+      "status": "ok"
+    },
+    {
+      "auto_disabled": false,
+      "auto_reason": "",
+      "blocked": false,
+      "doh": "",
+      "id": "cloudflare",
+      "ipv4": [
+        "1.1.1.1",
+        "1.0.0.1"
+      ],
+      "ipv6": [],
+      "name": "Cloudflare",
+      "reason": "",
+      "sort": 200,
+      "status": "ok"
+    },
+    {
+      "auto_disabled": false,
+      "auto_reason": "",
+      "blocked": false,
+      "doh": "https://dns.google/dns-query",
+      "id": "google",
+      "ipv4": [
+        "8.8.8.8",
+        "8.8.4.4"
+      ],
+      "ipv6": [],
+      "name": "Google DNS",
+      "reason": "",
+      "sort": 300,
+      "status": "ok"
+    },
+    {
+      "auto_disabled": false,
+      "auto_reason": "",
+      "blocked": false,
+      "doh": "",
+      "id": "adguard",
+      "ipv4": [
+        "94.140.14.14",
+        "94.140.15.15"
+      ],
+      "ipv6": [],
+      "name": "AdGuard DNS",
+      "reason": "",
+      "sort": 400,
+      "status": "ok"
+    },
+    {
+      "auto_disabled": false,
+      "auto_reason": "",
+      "blocked": false,
+      "doh": "https://dns.comss.one/dns-query",
+      "id": "comss",
+      "ipv4": [
+        "83.220.169.155",
+        "212.109.195.93"
+      ],
+      "ipv6": [],
+      "name": "Comss DNS",
+      "reason": "",
+      "sort": 500,
+      "status": "ok"
+    }
+  ],
+  "unchanged": false,
+  "version": 1795966175
+}
